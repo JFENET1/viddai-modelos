@@ -12,3 +12,5 @@ confere o SHA-256 de cada um e troca o modelo, sem reinstalar.
 Para publicar outra versão: `python publicar.py PASTA`, depois commit e push.
 
 Parte do treino usou fotos do Intel Image Classification, que não tem licença clara. Verifique antes de uso comercial.
+
+Em `testes/` ficam checkpoints de treino para quem quiser experimentar; o app não os usa.
