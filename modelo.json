@@ -1,10 +1,10 @@
 {
- "versao": 3,
- "nome": "Realista 1",
+ "versao": 4,
+ "nome": "Realista 2",
  "arquivos": {
   "rede.onnx": {
    "tamanho": 23111494,
-   "sha256": "281fda573815f31124d9838bee70727f3a9b861988fc5ea4873ec00abfbb4895"
+   "sha256": "2ed657062fccdfef66d9ee011e5b1914058508ebe8616ca347563dca9c253efe"
   },
   "decodificador.onnx": {
    "tamanho": 4938631,
@@ -16,7 +16,7 @@
   },
   "config.json": {
    "tamanho": 2641,
-   "sha256": "fe93640b896b1e3a4e3c5227c98187c1f53aab2b0366cc000b1352eb76c99db9"
+   "sha256": "b6c616add409cff60e471d2056b591d69903d5b136f49fade336dc3f4003d8d0"
   }
  }
 }
