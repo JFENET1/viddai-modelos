@@ -8,6 +8,7 @@ confere o SHA-256 de cada um e troca o modelo, sem reinstalar.
 | Versão | Nome | O que faz |
 |---|---|---|
 | 1 | Desenhos 1 | Gato comendo e pulando, carro, sino, coração, estrela, foguete, peixe, pássaro e bola |
+| 3 | Realista 1 | Pessoas, pássaros e carros reais, ainda bem borrados, e os desenhos, com menos nitidez que na versão 1 e sem o gato pulando |
 
 Para publicar outra versão: `python publicar.py PASTA`, depois commit e push.
 

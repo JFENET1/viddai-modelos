@@ -1,22 +1,22 @@
 {
- "versao": 1,
- "nome": "Desenhos 1",
+ "versao": 3,
+ "nome": "Realista 1",
  "arquivos": {
   "rede.onnx": {
-   "tamanho": 18685149,
-   "sha256": "b517d358072e6fcf05e1f684a1d51949bb5bf8e7259390f46478a673823a0453"
+   "tamanho": 23111494,
+   "sha256": "281fda573815f31124d9838bee70727f3a9b861988fc5ea4873ec00abfbb4895"
   },
   "decodificador.onnx": {
-   "tamanho": 4698745,
-   "sha256": "f21c69b52f581be72828ec1a4b850a6fc705362ea478f8b21a7fc18b72de9489"
+   "tamanho": 4938631,
+   "sha256": "add55108f572ef78d68e184af284c1573cb3f987f80c0c5be52816c47193e3b7"
   },
   "mel.bin": {
    "tamanho": 131328,
    "sha256": "a418054d6ab99ba35206c7f601ecf833390f5a66ab9cfdff22f0640b6d0b69e6"
   },
   "config.json": {
-   "tamanho": 1983,
-   "sha256": "39dff4b7e1d429f78acf77baa08720c8d891953353cdc4564dfafd7032144038"
+   "tamanho": 2641,
+   "sha256": "fe93640b896b1e3a4e3c5227c98187c1f53aab2b0366cc000b1352eb76c99db9"
   }
  }
 }
